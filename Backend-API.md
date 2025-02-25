@@ -151,7 +151,7 @@
 ## Portfolio
 
 ### Get Portfolio
-- Endpoint: `GET /api/portfolio`
+- Endpoint: `GET /api/portfolio/current`
 - Authentication: Required
 - Response: List of portfolio positions
 
