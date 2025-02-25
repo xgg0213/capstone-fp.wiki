@@ -155,6 +155,11 @@
 - Authentication: Required
 - Response: List of portfolio positions
 
+### Update Portfolio
+- Endpoint: `POST /api/portfolio/current`
+- Authentication: Required
+- Response: update the balance amount
+
 ## Transactions
 
 ### Get User's Transactions
