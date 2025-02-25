@@ -68,7 +68,7 @@
 ## Orders
 
 ### Get User's Orders
-- Endpoint: `GET /api/orders`
+- Endpoint: `GET /api/orders/current`
 - Authentication: Required
 - Query Parameters:
   - `status`: Filter orders by status (optional)
